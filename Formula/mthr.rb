@@ -5,8 +5,8 @@
 class Mthr < Formula
   desc "Mothership command-line tool for a fleet of coding agents"
   homepage "https://www.npmjs.com/package/@mthr/cli"
-  url "https://registry.npmjs.org/@mthr/cli/-/cli-0.2.0.tgz"
-  sha256 "724d8fc81b4833348bce2c94c23fb7973cfb6da41707e561f0fb2393eb0f487c"
+  url "https://registry.npmjs.org/@mthr/cli/-/cli-0.4.0.tgz"
+  sha256 "8dfd512a177ed3a7b1573bffb6cd53b06023ec5a1bd75cbf13a60f462c32c168"
   license "MIT"
 
   depends_on "node"
